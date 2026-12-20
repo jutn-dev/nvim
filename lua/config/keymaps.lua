@@ -1,3 +1,4 @@
+-- this file id for nvim default keymaps or for my custom ones. NOT FOR PLUGIN KEYBIDS
 local opts = { noremap = true, silent = true }
 
 local term_opts = { silent = true }
@@ -9,11 +10,6 @@ vim.api.nvim_set_keymap("n", "<F2>", "<cmd>lua vim.lsp.buf.rename()<CR>", { nore
 
 keymap("i","<C-ö>","<Esc>",opts)
 keymap("v","<C-ö>","<Esc>",opts)
--- Better window navigation
-keymap("n", "<C-h>", "<C-w>h", opts)
-keymap("n", "<C-j>", "<C-w>j", opts)
-keymap("n", "<C-k>", "<C-w>k", opts)
-keymap("n", "<C-l>", "<C-w>l", opts)
 
 
 

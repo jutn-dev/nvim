@@ -7,4 +7,4 @@ require("plugins/lualine")
 require("plugins/toggleterm")
 require("plugins/rust")
 require("plugins/flutter")
-
+require("plugins/dap")

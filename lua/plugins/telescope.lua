@@ -11,7 +11,7 @@ vim.pack.add({
 			  -- disables netrw and use telescope-file-browser in its place
 			  cwd_to_path = true,
 			  depth = 1,
-			  hijack_netrw = true,
+			  --hijack_netrw = true,
 			  hidden = true,
 			  },
 			},

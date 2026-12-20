@@ -1,6 +1,9 @@
 --vim.g.loaded_netrw = 1
 --vim.g.loaded_netrwPlugin = 1
 
+--disable dir
+vim.g.loaded_nvim_dir_plugin = 1
+
 vim.opt.exrc = true
 
 -- set termguicolors to enable highlight groups
@@ -56,7 +59,6 @@ vim.cmd [[set iskeyword+=-]]
 vim.cmd [[set formatoptions-=cro]] -- TODO: this doesn't seem to work
 
 vim.cmd "cd %:p:h"
-
 
 vim.diagnostic.config({
 	virtual_text = true,
